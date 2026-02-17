@@ -1,0 +1,189 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: #083A4D;
+  color: #e0e0e0;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a4a61;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #F4B400;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E5A200;
+}
+
+/* Custom utilities */
+.section-padding {
+  @apply px-6 py-16 md:px-12 md:py-24;
+}
+
+.container-wide {
+  @apply max-w-7xl mx-auto;
+}
+
+.gradient-text {
+  @apply bg-gradient-to-r from-blue-800 to-yellow-500 bg-clip-text text-transparent;
+}
+
+.glass-effect {
+  @apply backdrop-blur-md bg-white/10 border border-white/20 rounded-lg;
+}
+
+.card-hover {
+  @apply transition-all duration-300 hover:shadow-2xl hover:-translate-y-2;
+}
+
+.btn-primary {
+  @apply px-6 py-3 bg-brand text-white rounded-lg font-semibold hover:bg-blue-900 transition-all duration-300;
+}
+
+.btn-secondary {
+  @apply px-6 py-3 border-2 border-brand text-brand rounded-lg font-semibold hover:bg-brand hover:text-white transition-all duration-300;
+}
+
+/* Header Button Styles */
+.header-btn {
+  @apply px-6 py-3 rounded-full font-semibold transition-all duration-300 inline-flex items-center gap-2 whitespace-nowrap;
+}
+
+.header-btn.primary {
+  @apply bg-brand text-white hover:bg-blue-700 shadow-lg hover:shadow-xl hover:scale-105;
+}
+
+.header-btn.secondary {
+  @apply bg-black text-white hover:bg-gray-800 border-2 border-black shadow-lg hover:shadow-xl hover:scale-105;
+}
+
+/* Compact Header Button Styles */
+.header-btn-compact {
+  @apply px-5 py-2 rounded-full font-semibold transition-all duration-300 inline-flex items-center gap-1 whitespace-nowrap text-sm;
+}
+
+.header-btn-compact.primary {
+  @apply bg-brandAccent text-black hover:bg-yellow-500 shadow-lg hover:shadow-xl hover:scale-105;
+}
+
+.header-btn-compact.secondary {
+  @apply bg-black text-white hover:bg-gray-800 border border-black shadow-lg hover:shadow-xl hover:scale-105;
+}
+
+/* Hero Section Button Styles */
+.hero-btn {
+  @apply px-8 py-4 rounded-full font-bold text-base transition-all duration-300 inline-flex items-center justify-center gap-2 whitespace-nowrap uppercase;
+}
+
+.hero-btn.primary {
+  @apply bg-brandAccent text-black hover:bg-yellow-500 shadow-lg hover:shadow-xl hover:scale-105;
+}
+
+.hero-btn.secondary {
+  @apply bg-transparent border-2 border-white text-white hover:bg-white hover:text-black transition-all shadow-lg hover:shadow-xl hover:scale-105;
+}
+
+/* Pixite-style hero button variants */
+.hero-btn-outline {
+  @apply px-8 py-4 rounded-full font-bold text-base transition-all duration-300 inline-flex items-center justify-center gap-2 whitespace-nowrap uppercase;
+  @apply border-2 border-white text-white bg-transparent hover:bg-white/10 shadow-lg hover:shadow-xl hover:scale-105;
+}
+
+.hero-btn-neon {
+  @apply px-8 py-4 rounded-full font-bold text-base transition-all duration-300 inline-flex items-center justify-center gap-2 whitespace-nowrap uppercase;
+  @apply bg-lime-400 text-black hover:bg-lime-300 shadow-lg hover:shadow-xl hover:scale-105;
+}
+
+/* Animation classes */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.float {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+.type-cursor {
+  display: none;
+  width: 10px;
+  height: 1.1em;
+  background: transparent;
+  border-right: 3px solid #F4B400;
+  animation: blink 1s steps(2, start) infinite;
+  vertical-align: middle;
+  margin-left: -4px;
+}
+
+/* Hero overlay fallback color in case utility classes fail */
+.hero-overlay-fallback {
+  background-color: rgba(8,58,77,0.65);
+}
+
+/* Hero split-color text and background */
+.hero-split-text {
+  background-image: linear-gradient(to right, #FFFFFF 0%, #FFFFFF 50%, #F4B400 50%, #F4B400 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-split-banner {
+  background-image: linear-gradient(to right, rgba(66, 135, 245, 0.85) 0%, rgba(66, 135, 245, 0.85) 50%, rgba(244, 180, 0, 0.85) 50%, rgba(244, 180, 0, 0.85) 100%);
+}
+
+/* Dropdown menu styles */
+.mega-dropdown-container {
+  position: relative;
+  overflow: visible;
+}
+
+.mega-dropdown {
+  position: fixed;
+  top: 80px;
+  left: 0;
+  right: 0;
+  width: 100vw;
+  z-index: 1000;
+}
+
+@media (max-width: 768px) {
+  .mega-dropdown {
+    position: fixed;
+    left: 0;
+    right: 0;
+    width: 100vw;
+  }
+}
+
+/* small negative top utility used by hero to lift under header */
+.mtop-20 { margin-top: -20px; }

@@ -1,0 +1,13 @@
+<svg viewBox="0 0 300 120" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+  <!-- Main Logo Text -->
+  <text x="10" y="55" font-family="Arial, sans-serif" font-size="56" font-weight="bold" letter-spacing="2">
+    <tspan fill="#00558B">E</tspan>
+    <tspan fill="#F5A623">V</tspan>
+    <tspan fill="#00558B">OWIZ</tspan>
+  </text>
+  
+  <!-- Subtitle -->
+  <text x="10" y="85" font-family="Arial, sans-serif" font-size="14" font-weight="bold" letter-spacing="3" fill="#00558B">
+    DIGITAL SOLUTIONS
+  </text>
+</svg>
