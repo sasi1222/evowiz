@@ -2,6 +2,14 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import { useState, useEffect, useRef } from 'react'
 import bigThinkerPattern from '../assets/images/big-thinker-pattern.png'
+import seoImg from '@/assets/images/seo.svg'
+
+
+import ppcIcon from '@/assets/images/ppc.svg'
+import smmIcon from '@/assets/images/smm.svg'
+import smaIcon from '@/assets/images/sma.svg'
+import contentIcon from '@/assets/images/content-marketing.svg'
+import webDesignIcon from '@/assets/images/web-design.svg'
 
 export default function CoreServicesSection() {
   const [currentIndex, setCurrentIndex] = useState(0)
@@ -9,57 +17,58 @@ export default function CoreServicesSection() {
   const [offsetY, setOffsetY] = useState(0)
   const sectionRef = useRef(null)
 
-  const services = [
-    {
-      id: 1,
-      title: 'Digital Marketing Services',
-      description: 'Integrated strategies to enhance online presence and drive conversions.',
-      image: '/src/assets/images/seo.svg',
-      icon: '/src/assets/images/seo.svg',
-    },
-    {
-      id: 2,
-      title: 'Pay Per Click (PPC) Marketing',
-      description: 'Targeted campaigns for instant traffic and maximum ROI.',
-      image: '/src/assets/images/service-2.jpg',
-       icon: '/src/assets/images/ppc.svg',
-    },
-    {
-      id: 3,
-      title: 'Social Media Marketing',
-      description: 'Engagement-driven strategies to build brand loyalty online.',
-      image: '/src/assets/images/service-3.jpg',
-      icon: '/src/assets/images/smm.svg',
-    },
-    {
-      id: 4,
-      title: 'Social Media Advertising',
-      description: 'Compelling ads that reach specific audiences and generate leads.',
-      image: '/src/assets/images/service-4.jpg',
-      icon: '/src/assets/images/sma.svg',
-    },
-    {
-      id: 5,
-      title: 'SEO Services',
-      description: 'Optimize your website for search engines and drive organic traffic.',
-      image: '/src/assets/images/service-5.jpg',
-      icon: '/src/assets/images/seo.svg',
-    },
-    {
-      id: 6,
-      title: 'Content Marketing',
-      description: 'Create engaging content that resonates with your target audience.',
-      image: '/src/assets/images/service-6.jpg',
-      icon: '/src/assets/images/content-marketing.svg',
-    },
-    {
-      id: 7,
-      title: 'Email Marketing',
-      description: 'Build relationships and drive conversions through email campaigns.',
-      image: '/src/assets/images/service-7.jpg',
-      icon: '/src/assets/images/web-design.svg',
-    },
-  ]
+const services = [
+  {
+    id: 1,
+    title: 'Digital Marketing Services',
+    description: 'Integrated strategies to enhance online presence and drive conversions.',
+    image: seoImg,
+    icon: seoImg,
+  },
+  {
+    id: 2,
+    title: 'Pay Per Click (PPC) Marketing',
+    description: 'Targeted campaigns for instant traffic and maximum ROI.',
+    image: ppcIcon,
+    icon: ppcIcon,
+  },
+  {
+    id: 3,
+    title: 'Social Media Marketing',
+    description: 'Engagement-driven strategies to build brand loyalty online.',
+    image: smmIcon,
+    icon: smmIcon,
+  },
+  {
+    id: 4,
+    title: 'Social Media Advertising',
+    description: 'Compelling ads that reach specific audiences and generate leads.',
+    image: smaIcon,
+    icon: smaIcon,
+  },
+  {
+    id: 5,
+    title: 'SEO Services',
+    description: 'Optimize your website for search engines and drive organic traffic.',
+    image: seoImg,
+    icon: seoImg,
+  },
+  {
+    id: 6,
+    title: 'Content Marketing',
+    description: 'Create engaging content that resonates with your target audience.',
+    image: contentIcon,
+    icon: contentIcon,
+  },
+  {
+    id: 7,
+    title: 'Email Marketing',
+    description: 'Build relationships and drive conversions through email campaigns.',
+    image: webDesignIcon,
+    icon: webDesignIcon,
+  },
+];
+
 
   const cardsPerView = 4
   const totalSlides = Math.ceil(services.length / cardsPerView)
